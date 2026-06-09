@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kaia Jacó Coastal | Apartamento de Renta Corta</title>
+    <style>
+        /* Estilos Generales - Paleta Playera/Elegante */
+        :root {
+            --azul-marino: #1A3644;
+            --arena: #F7F4EF;
+            --dorado: #C5A880;
+            --texto: #333333;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: var(--arena);
+            color: var(--texto);
+            line-height: 1.6;
+        }
+
+        /* Hero / Bienvenida */
+        .hero {
+            background: linear-gradient(rgba(26, 54, 68, 0.6), rgba(26, 54, 68, 0.6)), url('https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=1920&q=80') no-repeat center center/cover;
+            height: 80vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            color: white;
+            padding: 20px;
+        }
+
+        .hero h1 {
+            font-size: 3rem;
+            margin-bottom: 10px;
+            letter-spacing: 2px;
+        }
+
+        .hero p {
+            font-size: 1.3rem;
+            margin-bottom: 30px;
+            max-width: 600px;
+        }
+
+        /* Botón de Acción */
+        .btn-reserva {
+            background-color: var(--dorado);
+            color: white;
+            padding: 15px 35px;
+            font-size: 1.1rem;
+            text-decoration: none;
+            border-radius: 5px;
+            font-weight: bold;
+            transition: background 0.3s ease;
+        }
+
+        .btn-reserva:hover {
+            background-color: #b3956b;
+        }
+
+        /* Secciones */
+        .container {
+            max-width: 1000px;
+            margin: 60px auto;
+            padding: 0 20px;
+            text-align: center;
+        }
+
+        h2 {
+            color: var(--azul-marino);
+            font-size: 2rem;
+            margin-bottom: 40px;
+            position: relative;
+        }
+
+        h2::after {
+            content: '';
+            display: block;
+            width: 50px;
+            height: 3px;
+            background-color: var(--dorado);
+            margin: 10px auto 0 auto;
+        }
+
+        /* Amenidades / Características */
+        .amenidades {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 20px;
+            margin-top: 20px;
+        }
+
+        .amenidad-card {
+            background: white;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+        }
+
+        .amenidad-card h3 {
+            color: var(--azul-marino);
+            margin-top: 0;
+        }
+
+        /* Galería Simulada */
+        .galeria {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 15px;
+        }
+
+        .galeria img {
+            width: 100%;
+            height: 250px;
+            object-fit: cover;
+            border-radius: 8px;
+            transition: transform 0.3s ease;
+        }
+
+        .galeria img:hover {
+            transform: scale(1.03);
+        }
+
+        /* Contacto / Footer */
+        footer {
+            background-color: var(--azul-marino);
+            color: white;
+            padding: 40px 20px;
+            text-align: center;
+        }
+
+        footer p {
+            margin-bottom: 20px;
+        }
+
+        .btn-whatsapp {
+            background-color: #25D366;
+            color: white;
+            padding: 12px 25px;
+            text-decoration: none;
+            border-radius: 5px;
+            font-weight: bold;
+            display: inline-block;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- BIENVENIDA -->
+    <section class="hero">
+        <h1>KAIA JACÓ COASTAL</h1>
+        <p>Tu refugio moderno y tropical en el corazón de Jacó, Costa Rica. Diseñado para el descanso perfecto.</p>
+        <!-- REEMPLAZA EL LINK DE ABAJO CON TU AIRBNB O WHATSAPP -->
+        <a href="https://wa.me/TU_NUMERO" class="btn-reserva" target="_blank">Ver Disponibilidad</a>
+    </section>
+
+    <!-- SOBRE EL APARTAMENTO -->
+    <section class="container">
+        <h2>El Apartamento</h2>
+        <p>Disfruta de una estancia inolvidable con todas las comodidades de un hogar premium cerca del mar. Ideal para parejas, familias o nómadas digitales.</p>
+        
+        <div class="amenidades">
+            <div class="amenidad-card">
+                <h3>A/C & Wi-Fi</h3>
+                <p>Aire acondicionado en todas las áreas y Wi-Fi de alta velocidad.</p>
+            </div>
+            <div class="amenidad-card">
+                <h3>Equipado</h3>
+                <p>Cocina completa, sábanas premium y centro de lavado.</p>
+            </div>
+            <div class="amenidad-card">
+                <h3>Ubicación</h3>
+                <p>A minutos de la playa, restaurantes y el centro de Jacó.</p>
+            </div>
+            <div class="amenidad-card">
+                <h3>Zonas Comunes</h3>
+                <p>Acceso a piscina, seguridad 24/7 y parqueo privado.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- GALERÍA DE FOTOS -->
+    <section class="container">
+        <h2>Galería</h2>
+        <div class="galeria">
+            <!-- REEMPLAZA ESTAS IMÁGENES DE EJEMPLO CON LAS FOTOS DE TU APARTAMENTO -->
+            <img src="https://images.unsplash.com/photo-1540518614846-7eded433c457?auto=format&fit=crop&w=600&q=80" alt="Habitación Kaia Jacó">
+            <img src="https://images.unsplash.com/photo-1512917774080-9991f1c4c750?auto=format&fit=crop&w=600&q=80" alt="Sala Kaia Jacó">
+            <img src="https://images.unsplash.com/photo-1576013551627-0cc20b96c2a7?auto=format&fit=crop&w=600&q=80" alt="Piscina Jacó">
+        </div>
+    </section>
+
+    <!-- CONTACTO Y RESERVAS -->
+    <footer>
+        <h3>¿Listo para tus vacaciones en Jacó?</h3>
+        <p>Contáctanos directamente para tarifas especiales o reserva a través de tu plataforma favorita.</p>
+        <a href="https://wa.me/TU_NUMERO" class="btn-whatsapp" target="_blank">💬 Escríbenos por WhatsApp</a>
+    </footer>
+
+</body>
+</html>
